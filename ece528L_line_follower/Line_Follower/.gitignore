@@ -2,3 +2,9 @@
 /Release/
 /targetConfigs/
 .launches
+
+.metadata/
+.jxbrowser.userdata/
+RemoteSystemsTempFiles/
+dvt/
+.config/
