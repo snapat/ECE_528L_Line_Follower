@@ -1,6 +1,8 @@
 # ECE 528/L - Robotics and Embedded Systems with Lab
 **CSU Northridge**
 
+Demo: https://youtube.com/shorts/lW3bMAe4WeE?is=Shj-Al1QRAeD-TRG
+
 **Department of Electrical and Computer Engineering**
 
 ## Line Follower Lab
