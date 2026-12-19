@@ -1,7 +1,7 @@
 # ECE 528/L - Robotics and Embedded Systems with Lab
 **CSU Northridge**
 
-Demo: https://youtube.com/shorts/lW3bMAe4WeE?is=Shj-Al1QRAeD-TRG
+Demo: https://youtube.com/shorts/3mU5UMZ7ahc?is=WoQlJEgImi6Q07j6
 
 **Department of Electrical and Computer Engineering**
 
